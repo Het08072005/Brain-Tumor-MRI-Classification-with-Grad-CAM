@@ -1,6 +1,6 @@
 # Brain Tumor MRI Classification with Grad-CAM Visualization and Segmentation
 
-![Brain Tumor MRI Classification with Grad-CAM Visualization and Segmentation](brain-tumor-classifier.png)
+![Brain Tumor MRI Classification with Grad-CAM Visualization and Segmentation](demo-mri.png)
 
 ## Table of Contents
 1. [Introduction](#introduction)
